@@ -43,7 +43,7 @@ body.admin-bar .ot-header{top:32px}
 .ot-burger[aria-expanded=true] span{background:transparent}
 .ot-burger[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
 .ot-burger[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
-@media(max-width:1020px){
+@media(max-width:1180px){
 .ot-bar{height:72px}.ot-logo img{height:44px}
 .ot-burger{display:block}.ot-bar>.ot-cta{display:none}
 .ot-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:14px 20px 24px;flex-direction:column;box-shadow:0 30px 50px -30px rgba(7,27,44,.5)}
@@ -129,3 +129,5 @@ body.admin-bar .ot-header{top:32px}
 @media(max-width:980px){.o-sys{max-width:420px;margin-top:16px}.o-ncard{width:74%}.o-n{font-size:12px;padding:7px 11px 7px 7px;gap:8px}.o-n .ic{width:26px;height:26px}.o-n .ic svg{width:14px;height:14px}.o-n small{font-size:9px}.o-n.n1{top:19%;left:-2%}.o-n.n2{top:72%;left:-2%}.o-n.n3{top:60%;right:-3%}.o-meet .o-split{gap:36px}}
 @media(max-width:480px){.o-spec{grid-template-columns:1fr 1fr 1fr;width:100%}.o-spec div{padding:10px 12px}.o-spec b{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.o-wires path,.o-status i{animation:none}}
+
+.ot-fbottom a{color:inherit;text-decoration:underline;text-underline-offset:3px}
